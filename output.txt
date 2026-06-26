@@ -1,0 +1,46 @@
+==================================================
+   🤖  Welcome to PyBot!
+   Type 'bye' or 'exit' to quit.
+==================================================
+
+You: hello
+PyBot: Hi there! I'm PyBot. How can I help you today? 😊
+
+You: what is your name
+PyBot: I'm PyBot, your friendly rule-based Python chatbot!
+
+You: how are you
+PyBot: I'm just a bot, but I'm running perfectly! Thanks for asking. 😄
+
+You: tell me a joke
+PyBot: Why do Python programmers wear glasses? Because they can't C! 🤓
+
+You: help
+PyBot: I can chat about greetings, my name, the time, jokes, and more! Just type naturally.
+
+You: what can you do
+PyBot: I can chat about greetings, my name, the time, jokes, and more! Just type naturally.
+
+You: python
+PyBot: Python is a fantastic language — clean, powerful, and beginner-friendly. You've made a great choice! 🐍
+
+You: i am sad today
+PyBot: I'm sorry to hear that. 😢 Remember: every storm passes. You've got this! 💪
+
+You: that made me feel awesome
+PyBot: That's wonderful to hear! Keep that positive energy going! 🎉
+
+You: what time is it
+PyBot: I don't have a live clock, but Python's `datetime.now()` can tell you in a real app! ⏰
+
+You: what about the weather
+PyBot: I can't check the weather, but a quick Google search will! ☀️🌧️
+
+You: thank you
+PyBot: You're very welcome! 🙏 Anything else I can help with?
+
+You: how do you work exactly
+PyBot: Hmm, I'm not sure how to answer that yet. 🤔 Try asking about: greetings, jokes, Python, or type 'help'.
+
+You: bye
+PyBot: Goodbye! It was nice chatting with you. Come back soon! 👋
